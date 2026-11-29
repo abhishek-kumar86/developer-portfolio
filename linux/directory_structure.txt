@@ -1,0 +1,10 @@
+cd ~/DeveloperPortfolio/Linux
+{
+echo "=== User ==="; whoami
+echo "=== Kernel/OS ==="; uname -a
+echo "=== Current Directory ==="; pwd
+echo "=== Disk Usage ==="; df -h
+echo "=== Memory ==="; free -h
+echo "=== CPU ==="; lscpu
+echo "=== Termux Info ==="; termux-info
+} > system_profile.txt
